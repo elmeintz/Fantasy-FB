@@ -1,0 +1,291 @@
+player,position,team,proj_points,last3,team_last3_wins,next_round_factor,note
+Jahmyr Gibbs,RB,Lions,30.65,33.17,2.0,1.0,
+Brock Purdy,QB,49ers,25.01,27.73,3.0,1.0,
+Kenneth Walker III,RB,Chiefs,23.83,22.57,2.0,1.0,
+Chuba Hubbard,RB,Panthers,23.67,27.73,2.0,1.0,
+Christian McCaffrey,RB,49ers,22.44,19.37,3.0,1.0,
+Joe Burrow,QB,Bengals,21.49,16.43,1.0,1.0,Questionable (week 13 report)
+Caleb Williams,QB,Bears,19.91,20.27,3.0,1.0,
+Josh Allen,QB,Bills,19.58,12.46,2.0,1.0,
+Amon-Ra St. Brown,WR,Lions,18.71,16.13,2.0,1.0,
+Justin Jefferson,WR,Vikings,18.4,23.33,2.0,1.0,
+James Cook,RB,Bills,18.25,17.0,2.0,1.0,
+Jared Goff,QB,Lions,18.18,17.17,2.0,1.0,
+Bryce Young,QB,Panthers,18.06,18.77,2.0,1.0,
+Patrick Mahomes,QB,Chiefs,17.87,15.11,2.0,1.0,
+Jonah Coleman,RB,Broncos,17.83,22.13,2.0,1.0,
+Ja'Marr Chase,WR,Bengals,17.74,13.27,1.0,1.0,
+Jordan Love,QB,Packers,17.68,14.39,1.0,1.0,
+Drake Maye,QB,Patriots,17.48,14.58,2.0,1.0,Out (week 13 report)
+Tee Higgins,WR,Bengals,17.28,14.7,1.0,1.0,Questionable (week 13 report)
+Christian Watson,WR,Packers,17.23,14.5,1.0,1.0,Questionable (week 13 report)
+D'Andre Swift,RB,Bears,16.6,14.87,3.0,1.0,
+Parker Washington,WR,Jaguars,16.59,20.2,1.0,1.0,Out (week 13 report)
+Trevor Lawrence,QB,Jaguars,16.5,13.24,1.0,1.0,
+Tetairoa McMillan,WR,Panthers,16.4,18.4,2.0,1.0,
+Matthew Golden,WR,Packers,16.28,14.17,1.0,1.0,Questionable (week 13 report)
+Rhamondre Stevenson,RB,Patriots,15.88,19.7,2.0,1.0,
+Rome Odunze,WR,Bears,15.5,21.7,3.0,1.0,
+George Kittle,TE,49ers,15.24,15.57,3.0,1.0,
+Deebo Samuel Sr.,WR,49ers,15.04,16.83,3.0,1.0,Out (week 13 report)
+Bhayshul Tuten,RB,Jaguars,14.66,12.5,1.0,1.0,Out (week 13 report)
+Aaron Rodgers,QB,Steelers,14.34,12.16,2.0,1.0,no stats in team's last 2 games
+Mike Evans,WR,49ers,14.2,12.73,3.0,1.0,Questionable (week 13 report)
+Isaiah Likely,TE,Giants,13.89,9.07,2.0,1.0,
+Malik Nabers,WR,Giants,13.8,11.63,2.0,1.0,Questionable (week 13 report)
+Kyler Murray,QB,Vikings,13.67,17.35,2.0,1.0,no stats in team's last 2 games
+Bo Nix,QB,Broncos,13.47,11.79,2.0,1.0,
+Emmett Johnson,RB,Chiefs,13.4,16.63,2.0,1.0,
+Kirk Cousins,QB,Vikings,13.39,12.77,2.0,1.0,
+RJ Harvey,RB,Broncos,13.09,15.4,2.0,1.0,Questionable (week 13 report)
+Josh Jacobs,RB,Packers,12.95,11.47,1.0,1.0,Questionable (week 13 report)
+Travis Kelce,TE,Chiefs,12.9,14.3,2.0,1.0,
+Jaylen Warren,RB,Steelers,12.73,7.4,2.0,1.0,
+Cam Skattebo,RB,Giants,12.71,13.43,2.0,1.0,Out (week 13 report)
+Pat Bryant,WR,Broncos,12.71,15.3,2.0,1.0,
+Jameson Williams,WR,Lions,12.65,12.23,2.0,1.0,
+Tyquan Thornton,WR,Chiefs,12.28,14.97,2.0,1.0,no stats in team's last 2 games
+Aaron Jones,RB,Vikings,12.22,14.03,2.0,1.0,
+J.J. McCarthy,QB,Giants,12.15,13.62,2.0,1.0,
+T.J. Hockenson,TE,Vikings,12.12,13.53,2.0,1.0,
+Jalen Coker,WR,Panthers,12.03,12.97,2.0,1.0,
+Luther Burden III,WR,Bears,11.67,6.43,3.0,1.0,
+Kyle Monangai,RB,Bears,11.55,8.5,3.0,1.0,
+Tyler Bass,K,Bills,11.49,12.0,2.0,1.0,
+DJ Moore,WR,Bills,11.43,11.37,2.0,1.0,
+Khalil Shakir,WR,Bills,11.41,13.87,2.0,1.0,
+Keenan Allen,WR,49ers,11.35,11.0,3.0,1.0,
+Chase Brown,RB,Bengals,11.33,7.63,1.0,1.0,
+Jakobi Meyers,WR,Jaguars,11.11,13.93,1.0,1.0,
+Rashee Rice,WR,Chiefs,10.79,8.13,2.0,1.0,
+Josh Downs,WR,Chiefs,10.78,9.6,2.0,1.0,
+Tommy DeVito,QB,Patriots,10.6,14.52,2.0,1.0,
+Cam Little,K,Jaguars,10.6,10.33,1.0,1.0,
+Sam LaPorta,TE,Lions,10.3,9.63,2.0,1.0,
+Mack Hollins,WR,Patriots,10.17,10.4,2.0,1.0,
+Chris Boswell,K,Steelers,9.91,10.0,2.0,1.0,
+Will Reichard,K,Vikings,9.89,7.67,2.0,1.0,
+Dominic Zvada,K,Giants,9.74,10.33,2.0,1.0,
+Dalton Kincaid,TE,Bills,9.7,8.4,2.0,1.0,
+Jaylen Waddle,WR,Broncos,9.6,10.0,2.0,1.0,
+Steelers defense,DST,Steelers,9.55,11.33,2.0,1.0,
+DK Metcalf,WR,Steelers,9.38,7.9,2.0,1.0,
+Jake Bates,K,Lions,9.34,9.0,2.0,1.0,
+Cairo Santos,K,Bears,9.25,8.67,3.0,1.0,
+Trey Smack,K,Packers,9.22,11.0,1.0,1.0,
+Pat Freiermuth,TE,Steelers,9.09,7.63,2.0,1.0,Questionable (week 13 report)
+Malachi Fields,WR,Giants,8.82,10.97,2.0,1.0,
+DeMario Douglas,WR,Patriots,8.74,6.0,2.0,1.0,
+Hunter Henry,TE,Patriots,8.64,8.1,2.0,1.0,
+49ers defense,DST,49ers,8.58,11.33,3.0,1.0,
+Evan McPherson,K,Bengals,8.58,7.67,1.0,1.0,
+Wil Lutz,K,Broncos,8.5,8.67,2.0,1.0,
+Brenton Strange,TE,Jaguars,8.48,8.1,1.0,1.0,Out (week 13 report)
+Bears defense,DST,Bears,8.45,9.33,3.0,1.0,
+Colston Loveland,TE,Bears,8.44,6.93,3.0,1.0,Out (week 13 report)
+Jordan Mason,RB,Vikings,8.42,9.9,2.0,1.0,
+Darren Waller,TE,Panthers,8.33,7.23,2.0,1.0,
+Romeo Doubs,WR,Patriots,8.2,5.9,2.0,1.0,Questionable (week 13 report)
+Mike Gesicki,TE,Bengals,8.09,5.67,1.0,1.0,
+Vikings defense,DST,Vikings,7.97,4.33,2.0,1.0,
+Jameis Winston,QB,Giants,7.96,6.33,2.0,1.0,
+Ryan Fitzgerald,K,Panthers,7.81,6.67,2.0,1.0,
+Harrison Butker,K,Chiefs,7.76,7.0,2.0,1.0,
+Broncos defense,DST,Broncos,7.74,8.67,2.0,1.0,
+Chris Rodriguez Jr.,RB,Jaguars,7.74,10.03,1.0,1.0,
+Chiefs defense,DST,Chiefs,7.58,8.0,2.0,1.0,
+Jordan Addison,WR,Vikings,7.58,7.5,2.0,1.0,Questionable (week 13 report)
+Jordan Watkins,WR,49ers,7.51,5.57,3.0,1.0,
+Andy Borregales,K,Patriots,7.49,8.67,2.0,1.0,
+Germie Bernard,WR,Steelers,7.44,6.03,2.0,1.0,
+Eli Raridon,TE,Patriots,7.4,8.53,2.0,1.0,
+Samaje Perine,RB,Bengals,7.36,8.6,1.0,1.0,
+Xavier Worthy,WR,Chiefs,7.21,6.77,2.0,1.0,
+Eddy Pineiro,K,49ers,7.17,7.33,3.0,1.0,
+Roman Wilson,WR,Steelers,7.12,5.37,2.0,1.0,
+Packers defense,DST,Packers,7.1,6.67,1.0,1.0,
+Tucker Kraft,TE,Packers,7.04,3.33,1.0,1.0,
+Jaxson Dart,QB,Giants,6.92,13.7,2.0,1.0,no stats in team's last 2 games
+Rico Dowdle,RB,Steelers,6.58,4.7,2.0,1.0,
+Bills defense,DST,Bills,6.56,6.0,2.0,1.0,
+Max Hurleman,WR,Steelers,6.49,8.57,2.0,1.0,
+Case Keenum,QB,Bears,6.49,12.6,3.0,1.0,no stats in team's last 2 games
+Demarcus Robinson,WR,49ers,6.33,8.2,3.0,1.0,no stats in team's last 2 games
+Darnell Washington,TE,Steelers,6.3,4.37,2.0,1.0,
+Mitchell Evans,TE,Panthers,6.26,10.33,2.0,1.0,
+Efton Chism III,WR,Patriots,6.18,7.53,2.0,1.0,no stats in team's last 2 games
+Tyrone Tracy Jr.,RB,Giants,6.17,10.77,2.0,1.0,Doubtful (week 13 report)
+Josh Cameron,WR,Jaguars,6.16,7.23,1.0,1.0,
+Kalif Raymond,WR,Bears,6.08,3.4,3.0,1.0,
+Panthers defense,DST,Panthers,6.06,7.0,2.0,1.0,
+Devin Singletary,RB,Giants,6.05,5.37,2.0,1.0,
+Ty Johnson,RB,Bills,6.04,6.2,2.0,1.0,
+A.J. Brown,WR,Patriots,6.04,6.07,2.0,1.0,no stats in team's last 2 games
+Tommy Tremble,TE,Panthers,5.96,4.1,2.0,1.0,
+Courtland Sutton,WR,Broncos,5.9,5.63,2.0,1.0,
+Bengals defense,DST,Bengals,5.88,5.0,1.0,1.0,
+Keon Coleman,WR,Bills,5.8,1.93,2.0,1.0,
+Jaguars defense,DST,Jaguars,5.8,2.67,1.0,1.0,
+Mason Rudolph,QB,Steelers,5.74,8.1,2.0,1.0,
+Lions defense,DST,Lions,5.62,5.0,2.0,1.0,
+MarShawn Lloyd,RB,Packers,5.55,4.03,1.0,1.0,
+Pierre Strong,RB,Packers,5.5,5.73,1.0,1.0,no stats in team's last 2 games
+Savion Williams,WR,Packers,5.48,3.63,1.0,1.0,
+Evan Engram,TE,Broncos,5.39,6.5,2.0,1.0,
+Giants defense,DST,Giants,5.32,4.33,2.0,1.0,
+TreVeyon Henderson,RB,Patriots,5.29,4.03,2.0,1.0,no stats in team's last 2 games
+Patriots defense,DST,Patriots,5.26,5.33,2.0,1.0,
+Xavier Gipson,WR,Giants,5.23,6.9,2.0,1.0,
+J.K. Dobbins,RB,Broncos,5.11,1.5,2.0,1.0,no stats in team's last 2 games
+Myles Price,WR,Vikings,5.01,8.9,2.0,1.0,Questionable (week 13 report)
+Andrei Iosivas,WR,Bengals,4.96,5.43,1.0,1.0,
+Carson Wentz,QB,Vikings,4.93,1.57,2.0,1.0,no stats in team's last 2 games
+Tai Felton,WR,Vikings,4.81,6.6,2.0,1.0,
+Gavin Bartholomew,TE,Vikings,4.74,5.03,2.0,1.0,
+Noah Gray,TE,Chiefs,4.72,4.83,2.0,1.0,
+Josh Palmer,WR,Bills,4.7,2.0,2.0,1.0,no stats in team's last 2 games
+Mac Jones,QB,49ers,4.59,5.53,3.0,1.0,Questionable (week 13 report)
+Jack Endries,TE,Bengals,4.57,5.4,1.0,1.0,
+Colbie Young,WR,Bengals,4.54,5.93,1.0,1.0,
+Isaac TeSlaa,WR,Lions,4.51,3.6,2.0,1.0,
+Zavion Thomas,WR,Bears,4.46,7.5,3.0,1.0,
+Kaelon Black,RB,49ers,4.45,2.4,3.0,1.0,
+Darnell Mooney,WR,Giants,4.35,4.93,2.0,1.0,
+Michael Pittman,WR,Steelers,4.26,3.37,2.0,1.0,Questionable (week 13 report)
+Tanner Hudson,TE,Bengals,4.25,4.97,1.0,1.0,no stats in team's last 2 games
+Brian Thomas Jr.,WR,Jaguars,4.25,3.5,1.0,1.0,
+Dohnte Meyers,WR,Bengals,4.12,1.97,1.0,1.0,
+Drew Sample,TE,Bengals,3.91,2.43,1.0,1.0,
+Cyrus Allen,WR,Chiefs,3.81,4.17,2.0,1.0,
+Sione Vaki,RB,Lions,3.74,3.83,2.0,1.0,
+Salvon Ahmed,RB,Bears,3.73,4.83,3.0,1.0,
+Chris Brooks,RB,Packers,3.67,4.17,1.0,1.0,
+Nate Boerkircher,TE,Jaguars,3.65,2.17,1.0,1.0,
+John Metchie III,WR,Panthers,3.64,2.4,2.0,1.0,
+Cole Kmet,TE,Bears,3.58,3.3,3.0,1.0,no stats in team's last 2 games
+Jonnu Smith,TE,Packers,3.55,2.8,1.0,1.0,Questionable (week 13 report)
+Marvin Mims Jr.,WR,Broncos,3.49,3.77,2.0,1.0,
+Roschon Johnson,RB,Bears,3.41,1.27,3.0,1.0,
+Brandin Cooks,WR,49ers,3.38,3.03,3.0,1.0,no stats in team's last 2 games
+Erick All,TE,Bengals,3.37,4.53,1.0,1.0,no stats in team's last 2 games
+Ameer Abdullah,RB,Jaguars,3.35,5.8,1.0,1.0,
+Kyle Juszczyk,RB,49ers,3.34,1.23,3.0,1.0,
+Theo Johnson,TE,Giants,3.32,3.27,2.0,1.0,no stats in team's last 2 games
+Kaleb Johnson,RB,Packers,3.23,3.2,1.0,1.0,
+Nate Adkins,TE,Broncos,3.2,1.5,2.0,1.0,
+Tyson Bagent,QB,Bears,3.13,4.05,3.0,1.0,no stats in team's last 2 games
+Jonathon Brooks,RB,Panthers,3.06,4.03,2.0,1.0,
+Corey Kiner,RB,Patriots,3.04,2.3,2.0,1.0,
+Adam Trautman,TE,Broncos,3.02,3.6,2.0,1.0,
+Dawson Knox,TE,Bills,3.0,2.7,2.0,1.0,
+Sam Roush,TE,Bears,2.8,3.67,3.0,1.0,
+Lan Larison,RB,Patriots,2.62,3.37,2.0,1.0,
+Jauan Jennings,WR,Vikings,2.59,3.37,2.0,1.0,
+Tyler Badie,RB,Broncos,2.55,1.37,2.0,1.0,
+Justin Tucker,K,Chiefs,2.52,10.0,2.0,1.0,
+Luke Farrell,TE,49ers,2.47,4.33,3.0,1.0,
+Kyle Williams,WR,Patriots,2.4,0.0,2.0,1.0,
+Bo Melton,WR,Packers,2.37,4.27,1.0,1.0,
+Mitchell Tinsley,WR,Bengals,2.3,1.03,1.0,1.0,
+J. Michael Sturdivant,WR,Packers,2.28,3.9,1.0,1.0,
+Ben Skowronek,WR,Steelers,2.23,0.9,2.0,1.0,no stats in team's last 2 games
+Najee Harris,RB,Giants,2.2,1.87,2.0,1.0,no stats in team's last 2 games
+Brock Wright,TE,Lions,2.19,2.47,2.0,1.0,
+Xavier Legette,WR,Panthers,2.12,2.8,2.0,1.0,
+Tanner Koziol,TE,Jaguars,2.08,1.87,1.0,1.0,
+Stephen Carlson,TE,Bears,2.06,2.67,3.0,1.0,
+Brandon Smith,WR,Steelers,1.99,2.63,2.0,1.0,no stats in team's last 2 games
+Josh Oliver,TE,Vikings,1.92,2.53,2.0,1.0,no stats in team's last 2 games
+Troy Franklin,WR,Broncos,1.88,1.17,2.0,1.0,
+Tyler Conklin,TE,Lions,1.82,2.27,2.0,1.0,
+Ben Yurosek,TE,Vikings,1.74,1.3,2.0,1.0,
+Jeshaun Jones,WR,Vikings,1.64,2.0,2.0,1.0,no stats in team's last 2 games
+Jalen Royals,WR,Chiefs,1.63,0.5,2.0,1.0,Out (week 13 report)
+Jayden Reed,WR,Packers,1.58,3.2,1.0,1.0,no stats in team's last 2 games
+AJ Dillon,RB,Panthers,1.57,1.27,2.0,1.0,no stats in team's last 2 games
+Trevor Etienne,RB,Panthers,1.55,1.43,2.0,1.0,
+KhaDarel Hodge,WR,49ers,1.53,1.83,3.0,1.0,no stats in team's last 2 games
+Brycen Tremayne,WR,Panthers,1.47,0.53,2.0,1.0,
+Lil'Jordan Humphrey,WR,Broncos,1.45,1.77,2.0,1.0,no stats in team's last 2 games
+Skyy Moore,WR,Packers,1.45,0.9,1.0,1.0,
+Thomas Fidone II,TE,Giants,1.44,1.9,2.0,1.0,
+Andrew Armstrong,WR,Chiefs,1.41,0.0,2.0,1.0,
+Keleki Latu,TE,Bills,1.36,1.33,2.0,1.0,
+Kenny Pickett,QB,Panthers,1.36,1.79,2.0,1.0,no stats in team's last 2 games
+Ray Davis,RB,Bills,1.22,0.83,2.0,1.0,
+DeeJay Dallas,RB,Vikings,1.21,1.3,2.0,1.0,
+Patrick Ricard,RB,Giants,1.12,1.37,2.0,1.0,
+Mark Redman,TE,Packers,1.09,1.47,1.0,1.0,no stats in team's last 2 games
+Charlie Jones,WR,Giants,1.09,0.0,2.0,1.0,no stats in team's last 2 games
+Demond Claiborne,RB,Vikings,1.02,0.97,2.0,1.0,no stats in team's last 2 games
+LeQuint Allen Jr.,RB,Jaguars,0.85,1.33,1.0,1.0,
+Jaydn Ott,RB,Chiefs,0.85,1.03,2.0,1.0,
+Gregory Desrosiers,RB,Giants,0.84,0.57,2.0,1.0,
+Cody Schrader,RB,Broncos,0.82,1.0,2.0,1.0,
+Reggie Gilliam,RB,Patriots,0.76,1.5,2.0,1.0,no stats in team's last 2 games
+Jacob Cowing,WR,49ers,0.73,0.0,3.0,1.0,
+Anthony Tyus III,RB,Panthers,0.7,0.0,2.0,1.0,
+Jahdae Walker,WR,Bears,0.69,0.0,3.0,1.0,
+Robert Tonyan,TE,Steelers,0.68,0.9,2.0,1.0,
+Jake Briningstool,TE,Chiefs,0.66,0.0,2.0,1.0,
+Max Brosmer,QB,Vikings,0.59,2.32,2.0,1.0,no stats in team's last 2 games
+Jordan James,RB,49ers,0.58,0.23,3.0,1.0,
+Chris Manhertz,TE,Giants,0.57,0.8,2.0,1.0,
+Lew Nichols III,RB,Steelers,0.56,0.1,2.0,1.0,
+Phil Mafah,RB,Giants,0.53,2.1,2.0,1.0,
+Jackson Hawes,TE,Bills,0.53,0.6,2.0,1.0,
+C.J. Williams,WR,Jaguars,0.52,1.05,1.0,1.0,
+Tyrell Shavers,WR,Bills,0.5,0.67,2.0,1.0,
+Brandon Johnson,WR,Steelers,0.48,1.9,2.0,1.0,no stats in team's last 2 games
+David Moore,WR,Panthers,0.47,0.0,2.0,1.0,no stats in team's last 2 games
+Jackson Meeks,TE,Lions,0.45,1.8,2.0,1.0,no stats in team's last 2 games
+Justin Watson,WR,Chiefs,0.43,1.7,2.0,1.0,no stats in team's last 2 games
+Tahj Brooks,RB,Bengals,0.42,0.6,1.0,1.0,
+Adam Prentice,RB,Broncos,0.39,0.33,2.0,1.0,
+Brashard Smith,RB,Chiefs,0.35,0.7,2.0,1.0,no stats in team's last 2 games
+Jalin Hyatt,WR,Giants,0.35,0.47,2.0,1.0,
+Joe Flacco,QB,Bengals,0.23,0.92,1.0,1.0,
+Nate Carter,RB,Chiefs,0.23,0.3,2.0,1.0,
+Travis Homer,RB,Steelers,0.19,0.0,2.0,1.0,no stats in team's last 2 games
+Tay Martin,WR,Lions,0.18,0.0,2.0,1.0,
+DeAndre Carter,WR,Lions,0.16,0.0,2.0,1.0,
+Quintin Morris,TE,Jaguars,0.16,0.0,1.0,1.0,
+Greg Dortch,WR,Bills,0.1,0.23,2.0,1.0,
+Jarrett Stidham,QB,Broncos,0.09,0.36,2.0,1.0,
+Quinn Ewers,QB,Jaguars,0.08,0.32,1.0,1.0,no stats in team's last 2 games
+Frank Gore Jr.,RB,Bills,0.08,0.3,2.0,1.0,no stats in team's last 2 games
+Jacob Saylors,RB,Lions,0.06,0.0,2.0,1.0,
+Joshua Dobbs,QB,Lions,0.02,0.08,2.0,1.0,no stats in team's last 2 games
+Kaden Wetjen,WR,Steelers,0.0,0.0,2.0,1.0,no stats in team's last 2 games
+Braxton Berrios,WR,Giants,0.0,0.0,2.0,1.0,no stats in team's last 2 games
+Cody White,WR,Vikings,0.0,0.0,2.0,1.0,
+Jabari Small,RB,Lions,0.0,0.0,2.0,1.0,no stats in team's last 2 games
+Eli Heidenreich,RB,Steelers,0.0,0.0,2.0,1.0,no stats in team's last 2 games
+Kolbe Katsis,WR,Broncos,0.0,0.0,2.0,1.0,no stats in team's last 2 games
+Tanner Arkin,TE,Patriots,0.0,0.0,2.0,1.0,no stats in team's last 2 games
+Riley Nowakowski,RB,Steelers,0.0,0.0,2.0,1.0,
+Skyler Bell,WR,Bills,0.0,0.0,2.0,1.0,
+Odell Beckham Jr.,WR,Giants,0.0,0.0,2.0,1.0,no stats in team's last 2 games
+Brayden Willis,TE,49ers,0.0,0.0,3.0,1.0,
+Nikko Remigio,WR,Chiefs,0.0,0.0,2.0,1.0,Out (week 13 report)
+Qadir Ismail,TE,Bears,0.0,0.0,3.0,1.0,
+Zavier Scott,RB,Bears,0.0,0.0,3.0,1.0,no stats in team's last 2 games
+Ben VanSumeren,RB,Chiefs,0.0,0.0,2.0,1.0,no stats in team's last 2 games
+Kaden Davis,WR,Bears,0.0,0.0,3.0,1.0,no stats in team's last 2 games
+Cameron Latu,TE,Patriots,0.0,0.0,2.0,1.0,
+Jacob De Jesus,WR,Chiefs,0.0,0.0,2.0,1.0,no stats in team's last 2 games
+Dalen Cambre,WR,Giants,0.0,0.0,2.0,1.0,no stats in team's last 2 games
+Trent Sherfield,WR,Bills,0.0,0.0,2.0,1.0,no stats in team's last 2 games
+Ja'Seem Reed,WR,Panthers,0.0,0.0,2.0,1.0,no stats in team's last 2 games
+Feleipe Franks,TE,Panthers,0.0,0.0,2.0,1.0,Questionable (week 13 report)
+Austin Trammell,WR,Jaguars,0.0,0.0,1.0,1.0,
+Jimmy Horn Jr.,WR,Panthers,0.0,0.0,2.0,1.0,no stats in team's last 2 games
+Coleman Owen,WR,Packers,0.0,0.0,1.0,1.0,no stats in team's last 2 games
+Max Bredeson,RB,Vikings,0.0,0.0,2.0,1.0,
+Ke'Shawn Williams,WR,Bengals,0.0,0.0,1.0,1.0,no stats in team's last 2 games
+Tom Kennedy,WR,Lions,0.0,0.0,2.0,1.0,no stats in team's last 2 games
+Tyrod Taylor,QB,Packers,-0.02,-0.04,1.0,1.0,no stats in team's last 2 games
+Nick Mullens,QB,Jaguars,-0.07,-0.3,1.0,1.0,no stats in team's last 2 games
+Behren Morton,QB,Patriots,-0.08,-0.3,2.0,1.0,
+Kyle Allen,QB,Bills,-0.17,-0.17,2.0,1.0,no stats in team's last 2 games
+Justin Fields,QB,Chiefs,-0.58,-0.77,2.0,1.0,no stats in team's last 2 games
